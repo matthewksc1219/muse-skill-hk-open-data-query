@@ -1,0 +1,5 @@
+name: hk_open_data_query
+title: 香港開放數據查詢 HK Open Data Query
+description: 用官方開放數據查天氣、交通、停車、急症等候、假期等香港即時資訊，標來源同更新時間，取唔到誠實標示。
+category: Data
+include_in_prompt: true
